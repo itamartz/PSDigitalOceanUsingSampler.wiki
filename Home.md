@@ -1,82 +1,53 @@
 # PSDigitalOcean Wiki
 
-Welcome to the PSDigitalOcean PowerShell module documentation!
+Welcome to the PSDigitalOcean PowerShell module documentation wiki!
 
-## Overview
+## 📚 Documentation Sections
 
-PSDigitalOcean is a comprehensive PowerShell module for managing
-DigitalOcean resources with enterprise-grade reliability and extensive
-test coverage.
+### Getting Started
 
-### Key Features
+- [Installation Guide](Installation-Guide)
+- [Configuration](Configuration)
+- [Quick Start](Quick-Start)
 
-- **96.16% Test Coverage** with 205 comprehensive tests
-- **Class-based Architecture** with strongly-typed PowerShell classes
-- **Complete API Integration** for DigitalOcean services
-- **Professional Documentation** with detailed help files
-- **Modern Build System** using Sampler framework
+### Function Reference
 
-## Available Functions
+- [Get-DigitalOceanAccount](Get-DigitalOceanAccount)
+- [Get-DigitalOceanImage](Get-DigitalOceanImage)
+- [Get-DigitalOceanRegion](Get-DigitalOceanRegion)
+- [Get-DigitalOceanSize](Get-DigitalOceanSize)
 
-### Public Functions
+### Advanced Topics
 
-| Function | Description | Version |
-|----------|-------------|---------|
-| `Get-DigitalOceanAccount` | Account information with pagination | 1.0.0 |
-| `Get-DigitalOceanImage` | DigitalOcean images with filtering | 1.0.0 |
-| `Get-DigitalOceanRegion` | DigitalOcean regions | 1.0.0 |
-| `Get-DigitalOceanSize` | DigitalOcean Droplet sizes | 1.1.0 |
+- [Class Architecture](Class-Architecture)
+- [Error Handling](Error-Handling)
+- [Pagination Patterns](Pagination-Patterns)
 
-### PowerShell Classes
+### Development
 
-| Class | Description | Properties |
-|-------|-------------|------------|
-| `Account` | Account information | Email, UUID, team, limits |
-| `Team` | Team information | Name, UUID |
-| `DigitalOceanImage` | Image metadata | ID, name, type, distribution |
-| `DigitalOceanRegion` | Region information | Name, slug, features |
-| `DigitalOceanSize` | Droplet specifications | Slug, memory, vCPUs, disk |
+- [Contributing Guidelines](Contributing)
+- [Testing Framework](Testing)
+- [Build System](Build-System)
 
-## Quick Start
+### Examples
 
-1. **Installation**
+- [Common Use Cases](Common-Use-Cases)
+- [Advanced Scenarios](Advanced-Scenarios)
 
-   ```powershell
-   Install-Module -Name PSDigitalOcean -Scope CurrentUser
-   ```
+### Troubleshooting
 
-1. **Configuration**
+- [Common Issues](Common-Issues)
+- [Performance Tips](Performance-Tips)
 
-   ```powershell
-   [Environment]::SetEnvironmentVariable(
-       "DIGITALOCEAN_TOKEN",
-       "your-api-token-here",
-       [System.EnvironmentVariableTarget]::User
-   )
-   ```
+## 🚀 Quick Links
 
-1. **Usage**
+- [GitHub Repository](https://github.com/Itamartz/PSDigitalOceanUsingSampler)
+- [PowerShell Gallery](https://www.powershellgallery.com/packages/PSDigitalOcean)
+- [DigitalOcean API Docs](https://docs.digitalocean.com/reference/api/)
 
-   ```powershell
-   # Get account information
-   Get-DigitalOceanAccount
-   
-   # Get all available sizes
-   Get-DigitalOceanSize -All
-   
-   # Get Ubuntu images
-   Get-DigitalOceanImage -Type distribution -Distribution ubuntu
-   
-   # Get all regions
-   Get-DigitalOceanRegion
-   ```
+---
 
-## Navigation
+## Last Updated
 
-- [[Get-DigitalOceanAccount]] - Account management
-- [[Get-DigitalOceanImage]] - Image management  
-- [[Get-DigitalOceanRegion]] - Region information
-- [[Get-DigitalOceanSize]] - Size specifications and Droplet sizing
-- [[API-Integration]] - Core API functionality
-- [[PowerShell-Classes]] - Class architecture
-- [[Development-Guide]] - Contributing guidelines
+This wiki is automatically updated with each release.  
+Last updated: 2025-07-22
